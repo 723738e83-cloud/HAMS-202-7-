@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مفاجأة السنة الجديدة 2027 لـ همس ❤️</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Arabic (Cairo & Tajawal) + English Accents (Great Vibes & Playfair Display) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Tajawal:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --bg-deep: #2a040d;
+      --bg-burgundy: #3d0814;
+      --bg-velvet: #5c0f22;
+      --gold: #e6c27a;
+      --cream: #fff8f0;
+      --rose-glow: #ff7a98;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+      color: var(--cream);
+      background:
+        radial-gradient(circle at 20% 15%, rgba(145, 22, 48, 0.45) 0%, transparent 45%),
+        radial-gradient(circle at 80% 85%, rgba(92, 15, 34, 0.65) 0%, transparent 50%),
+        linear-gradient(160deg, var(--bg-deep) 0%, var(--bg-burgundy) 45%, #24030b 100%);
+      overflow-x: hidden;
+    }
+
+    .font-script {
+      font-family: 'Great Vibes', cursive;
+      direction: ltr;
+    }
+
+    .font-serif-en {
+      font-family: 'Playfair Display', Georgia, serif;
+      direction: ltr;
+    }
+
+    /* Fullscreen ambient particles & confetti canvases */
+    #heartsCanvas,
+    #confettiCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    #heartsCanvas {
+      z-index: 1;
+    }
+
+    #confettiCanvas {
+      z-index: 50;
+    }
+
+    .layer-content {
+      position: relative;
+      z-index: 10;
+    }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(22px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pulseHeart {
+      0%, 100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 6px rgba(255, 122, 152, 0.4));
+      }
+      50% {
+        transform: scale(1.18);
+        filter: drop-shadow(0 0 14px rgba(255, 122, 152, 0.85));
+      }
+    }
+
+    .fade-in {
+      animation: fadeInUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .animate-heart {
+      display: inline-block;
+      animation: pulseHeart 1.8s ease-in-out infinite;
+    }
+
+    /* Frosted crimson glass cards */
+    .crimson-glass {
+      background: rgba(61, 8, 20, 0.58);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(230, 194, 122, 0.25);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    .timer-box {
+      background: linear-gradient(180deg, rgba(92, 15, 34, 0.65) 0%, rgba(42, 4, 13, 0.82) 100%);
+      border: 1px solid rgba(230, 194, 122, 0.32);
+      box-shadow:
+        0 12px 28px rgba(0, 0, 0, 0.42),
+        inset 0 1px 0 rgba(255, 248, 240, 0.12);
+    }
+
+    /* Textured cream greeting card */
+    .love-card {
+      background:
+        radial-gradient(circle at top right, rgba(255, 255, 255, 0.85), transparent 50%),
+        linear-gradient(145deg, #fffaf2 0%, #fff4e6 55%, #f5e6d3 100%);
+      color: #4a0a18;
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.55),
+        0 0 0 1px rgba(230, 194, 122, 0.45) inset;
+      position: relative;
+    }
+
+    .love-card-border {
+      border: 1.5px dashed rgba(92, 15, 34, 0.28);
+    }
+
+    /* Polaroid gallery cards */
+    .polaroid {
+      background: #fffaf4;
+      padding: 0.85rem 0.85rem 1.25rem;
+      border-radius: 0.35rem;
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.5);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .polaroid:nth-child(odd) {
+      transform: rotate(-1.8deg);
+    }
+
+    .polaroid:nth-child(even) {
+      transform: rotate(1.8deg);
+    }
+
+    .polaroid:hover {
+      transform: rotate(0deg) translateY(-6px) scale(1.03);
+      box-shadow: 0 26px 48px rgba(0, 0, 0, 0.65);
+      z-index: 20;
+    }
+
+    .polaroid-frame {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      background: linear-gradient(145deg, #3d0814, #24030b);
+      border-radius: 0.2rem;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .polaroid-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    /* Fullscreen Zoom / Lightbox Modal */
+    .lightbox-backdrop {
+      background: rgba(15, 2, 6, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .lightbox-img {
+      max-width: 100%;
+      max-height: 70vh;
+      object-fit: contain;
+      border-radius: 0.5rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      user-select: none;
+    }
+
+    /* Custom audio slider */
+    input[type="range"].audio-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 5px;
+      border-radius: 999px;
+      background: rgba(255, 248, 240, 0.22);
+      outline: none;
+      cursor: pointer;
+    }
+
+    input[type="range"].audio-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 14px;
+      height: 14px;
+      border-radius: 999px;
+      background: var(--gold);
+      box-shadow: 0 0 10px rgba(230, 194, 122, 0.85);
+      cursor: pointer;
+    }
+
+    input[type="range"].audio-slider::-moz-range-thumb {
+      width: 14px;
+      height: 14px;
+      border: none;
+      border-radius: 999px;
+      background: var(--gold);
+      box-shadow: 0 0 10px rgba(230, 194, 122, 0.85);
+      cursor: pointer;
+    }
+
+    .gold-glow {
+      text-shadow: 0 0 24px rgba(230, 194, 122, 0.35);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#7d1128] selection:text-[#fff8f0]">
+
+  <!-- Floating Hearts Background Canvas -->
+  <canvas id="heartsCanvas"></canvas>
+
+  <!-- Confetti Burst Canvas -->
+  <canvas id="confettiCanvas"></canvas>
+
+  <!-- =========================================================
+       FLOATING "BACK TO COUNTDOWN" BUTTON (Visible in Preview Mode)
+  ========================================================== -->
+  <button
+    id="backToCountdownBtn"
+    type="button"
+    class="hidden fixed top-4 left-4 z-40 px-4 py-2 rounded-full crimson-glass text-[#fff8f0] text-xs sm:text-sm font-semibold flex items-center gap-2 hover:bg-[#5c0f22] active:scale-95 transition cursor-pointer"
+  >
+    <span>الرجوع للعداد 🔒</span>
+  </button>
+
+  <!-- =========================================================
+       SECTION 1: LOCKED COUNTDOWN SCREEN (UTC+2)
+  ========================================================== -->
+  <section
+    id="countdownScreen"
+    class="layer-content min-h-screen w-full flex flex-col items-center justify-center px-5 py-12 text-center"
+  >
+    <div class="max-w-xl w-full mx-auto space-y-6 fade-in">
+      <!-- Romantic Badge -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full crimson-glass text-xs sm:text-sm text-[#e6c27a] tracking-wide">
+        <span>✨</span>
+        <span>مفاجأة لـ همس</span>
+        <span class="animate-heart">❤️</span>
+      </div>
+
+      <!-- Main Heading -->
+      <div class="space-y-1">
+        <p class="font-script text-4xl sm:text-5xl text-[#e6c27a] gold-glow">Happy New Year</p>
+        <h1 class="text-3xl sm:text-5xl font-extrabold text-[#fff8f0] tracking-wide leading-tight">
+          السنة الجديدة 2027
+        </h1>
+      </div>
+
+      <!-- Subtitle -->
+      <p class="text-sm sm:text-base text-[#fff8f0]/80 leading-relaxed max-w-md mx-auto">
+        فاضل شوية وقت بسيط ونبدأ سوا سنة جديدة كلها حب وفرحة.. الرسالة والصور هتتفتح تلقائياً أول ما الساعة تيجي 12 بتوقيت مصر.
+      </p>
+
+      <!-- Countdown Cards (RTL Grid: Seconds, Minutes, Hours, Days or natural order) -->
+      <div class="grid grid-cols-4 gap-2.5 sm:gap-4 pt-2 max-w-md mx-auto" dir="ltr">
+        <div class="timer-box rounded-2xl py-4 px-2 flex flex-col items-center">
+          <span id="days" class="font-serif-en text-2xl sm:text-4xl font-bold text-[#e6c27a] tabular-nums">00</span>
+          <span class="text-[11px] sm:text-xs text-[#fff8f0]/75 mt-1 font-medium">يوم</span>
+        </div>
+        <div class="timer-box rounded-2xl py-4 px-2 flex flex-col items-center">
+          <span id="hours" class="font-serif-en text-2xl sm:text-4xl font-bold text-[#e6c27a] tabular-nums">00</span>
+          <span class="text-[11px] sm:text-xs text-[#fff8f0]/75 mt-1 font-medium">ساعة</span>
+        </div>
+        <div class="timer-box rounded-2xl py-4 px-2 flex flex-col items-center">
+          <span id="minutes" class="font-serif-en text-2xl sm:text-4xl font-bold text-[#e6c27a] tabular-nums">00</span>
+          <span class="text-[11px] sm:text-xs text-[#fff8f0]/75 mt-1 font-medium">دقيقة</span>
+        </div>
+        <div class="timer-box rounded-2xl py-4 px-2 flex flex-col items-center">
+          <span id="seconds" class="font-serif-en text-2xl sm:text-4xl font-bold text-[#ff7a98] tabular-nums">00</span>
+          <span class="text-[11px] sm:text-xs text-[#fff8f0]/75 mt-1 font-medium">ثانية</span>
+        </div>
+      </div>
+
+      <!-- Subtle Hint -->
+      <p class="text-xs text-[#e6c27a]/80 pt-1">
+        1 يناير 2027 • 12:00 منتصف الليل (بتوقيت القاهرة UTC+2)
+      </p>
+
+      <!-- Preview Button -->
+      <div class="pt-4">
+        <button
+          id="previewBtn"
+          type="button"
+          class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-[#6d1228] via-[#8c1934] to-[#6d1228] border border-[#e6c27a]/50 text-[#fff8f0] text-sm sm:text-base font-bold shadow-[0_10px_28px_rgba(0,0,0,0.45)] hover:brightness-110 active:scale-95 transition cursor-pointer"
+        >
+          <span>معاينة المفاجأة 👀</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 2: UNLOCKED SURPRISE CONTENT
+  ========================================================== -->
+  <main
+    id="surpriseContent"
+    class="hidden layer-content w-full max-w-4xl mx-auto px-4 sm:px-6 pt-16 pb-20 space-y-14 sm:space-y-20"
+  >
+    <!-- Header -->
+    <header class="text-center space-y-2 fade-in">
+      <p class="font-script text-5xl sm:text-6xl text-[#e6c27a] gold-glow">Welcome 2027</p>
+      <h2 class="text-3xl sm:text-4xl font-extrabold text-[#fff8f0]">
+        كل سنة وإنتي طيبة يا همس <span class="animate-heart">❤️</span>
+      </h2>
+      <p class="text-sm sm:text-base text-[#fff8f0]/75">
+        بداية سنة جديدة وأنا محظوظ إنك فيها معايا
+      </p>
+    </header>
+
+    <!-- Ribboned Romantic Greeting Card -->
+    <section class="fade-in max-w-2xl mx-auto px-1">
+      <div class="love-card rounded-3xl p-3 sm:p-4">
+        <!-- Decorative SVG Velvet Burgundy Bow (Top-Right for RTL) -->
+        <svg
+          class="w-24 h-24 sm:w-28 sm:h-28 absolute -top-6 -right-5 z-20 drop-shadow-[0_10px_16px_rgba(0,0,0,0.45)] pointer-events-none"
+          viewBox="0 0 120 120"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <defs>
+            <linearGradient id="bowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#8c152e" />
+              <stop offset="50%" stop-color="#5c0f22" />
+              <stop offset="100%" stop-color="#2a040d" />
+            </linearGradient>
+          </defs>
+          <path d="M58 52 C42 76, 26 94, 14 108 L28 104 L34 114 C48 92, 58 72, 66 54 Z" fill="url(#bowGrad)" />
+          <path d="M64 52 C78 74, 92 90, 108 104 L98 90 L110 86 C92 72, 78 60, 68 48 Z" fill="url(#bowGrad)" />
+          <path d="M58 46 C34 14, 4 22, 16 50 C22 66, 44 60, 58 46 Z" fill="url(#bowGrad)" stroke="#b32440" stroke-width="0.9" />
+          <path d="M62 46 C86 14, 114 22, 102 50 C96 66, 74 60, 62 46 Z" fill="url(#bowGrad)" stroke="#b32440" stroke-width="0.9" />
+          <ellipse cx="60" cy="46" rx="10" ry="9" fill="#6b0d20" stroke="#c93855" stroke-width="0.9" />
+        </svg>
+
+        <div class="love-card-border rounded-2xl px-6 sm:px-10 py-10 sm:py-12 text-center space-y-5">
+          <p class="font-serif-en italic text-sm tracking-[0.22em] uppercase text-[#7a142b]">
+            For My Love, Hams
+          </p>
+
+          <h3 class="text-2xl sm:text-3xl font-extrabold text-[#3d0814]">
+            رسالة صغيرة من قلبي ليكي
+          </h3>
+
+          <div class="space-y-4 text-base sm:text-lg leading-loose text-[#4a0a18] font-medium">
+            <p>
+              يا همس، سنة جديدة بتبدأ وإنتي أحلى وأغلى حاجة في حياتي.
+              السنة اللي فاتت عدّت بسرعة، بس كل لحظة حلوة فيها كانت بسبب وجودك وضحكتك اللي بتنوّر يومي.
+            </p>
+            <p>
+              في سنة 2027 بتمنالك من كل قلبي سنة كلها فرحة، راحة بال، ونجاح يحقق كل اللي نفسك فيه.
+              ويا رب نفضل دايماً مع بعض، سند لبعض، ونبني ذكريات أجمل وأحلى في كل سنة جاية.
+            </p>
+          </div>
+
+          <div class="flex items-center justify-center gap-3 py-2">
+            <span class="h-[1px] w-14 bg-[#5c0f22]/30"></span>
+            <span class="text-[#8c152e] text-lg animate-heart">❤️</span>
+            <span class="h-[1px] w-14 bg-[#5c0f22]/30"></span>
+          </div>
+
+          <p class="text-lg sm:text-xl font-bold text-[#5c0f22]">
+            بحبك دايماً.. وإلى الأبد إن شاء الله
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Embedded Audio Player (./song.mp3) -->
+    <section class="max-w-md mx-auto space-y-3 fade-in">
+      <h3 class="text-center text-sm sm:text-base font-bold text-[#e6c27a] tracking-wide">
+        أغنيتنا المفضلة 🎵
+      </h3>
+
+      <div class="crimson-glass rounded-2xl p-4 sm:p-5 flex items-center gap-4">
+        <!-- Heart Badge -->
+        <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-[#6d1228] to-[#2a040d] border border-[#e6c27a]/40 flex items-center justify-center shrink-0 shadow-inner">
+          <svg class="w-7 h-7 text-[#ff7a98] animate-heart" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+        </div>
+
+        <!-- Controls -->
+        <div class="flex-1 min-w-0 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <div class="truncate">
+              <p class="text-base font-bold text-[#fff8f0] truncate">أغنية لـ همس</p>
+              <p class="text-xs text-[#e6c27a]/80">Our Special Song</p>
+            </div>
+
+            <button
+              id="playPauseBtn"
+              type="button"
+              aria-label="تشغيل أو إيقاف الأغنية"
+              class="w-11 h-11 rounded-full bg-gradient-to-br from-[#e6c27a] to-[#c99e4c] text-[#2a040d] flex items-center justify-center shadow-lg hover:brightness-110 active:scale-95 transition shrink-0 cursor-pointer"
+            >
+              <svg id="playIcon" class="w-5 h-5 mr-0.5" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+              <svg id="pauseIcon" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="space-y-1">
+            <input
+              id="progressBar"
+              type="range"
+              min="0"
+              max="100"
+              value="0"
+              class="audio-slider"
+              aria-label="تقدم الأغنية"
+              dir="ltr"
+            />
+            <div class="flex justify-between text-[11px] text-[#fff8f0]/65 tabular-nums" dir="ltr">
+              <span id="currentTime">0:00</span>
+              <span id="durationTime">0:00</span>
+            </div>
+          </div>
+
+          <p id="audioError" class="hidden text-xs text-[#ff9db3] bg-[#2a040d]/60 rounded-lg px-3 py-1.5 border border-[#ff7a98]/25">
+            تعذر تشغيل <strong>song.mp3</strong> — لو بتعاين محلياً، تأكد من وضع الملف جنب index.html.
+          </p>
+        </div>
+      </div>
+
+      <audio id="bgAudio" preload="metadata"></audio>
+    </section>
+
+    <!-- 6-Photo Polaroid Gallery -->
+    <section class="space-y-6 fade-in">
+      <div class="text-center space-y-1">
+        <p class="font-script text-4xl sm:text-5xl text-[#e6c27a] gold-glow">Memories of the Year</p>
+        <h3 class="text-2xl sm:text-3xl font-extrabold text-[#fff8f0]">ذكرياتنا الحلوة سوا 📸</h3>
+      </div>
+
+      <div id="polaroidGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7 sm:gap-8 px-2 sm:px-0">
+        <!-- Rendered dynamically from photos array -->
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center pt-8 pb-6 border-t border-[#e6c27a]/20 space-y-2">
+      <p class="font-script text-3xl sm:text-4xl text-[#ff9db3]">Made with love for Hams</p>
+      <p class="text-sm sm:text-base text-[#e6c27a] font-semibold">
+        كل سنة وإنتي طيبة ودايماً منورة حياتي ❤️
+      </p>
+    </footer>
+  </main>
+
+  <!-- =========================================================
+       FULLSCREEN ZOOM / LIGHTBOX MODAL
+  ========================================================== -->
+  <div
+    id="lightboxModal"
+    class="hidden fixed inset-0 z-50 lightbox-backdrop flex flex-col items-center justify-center p-4 sm:p-6"
+    role="dialog"
+    aria-modal="true"
+    aria-label="تكبير الصورة"
+  >
+    <!-- Top Bar -->
+    <div class="w-full max-w-4xl flex items-center justify-between gap-3 mb-3">
+      <span id="lightboxCounter" class="text-xs sm:text-sm text-[#e6c27a] font-bold">
+        1 / 6
+      </span>
+
+      <div class="flex items-center gap-2" dir="ltr">
+        <button
+          id="lightboxZoomBtn"
+          type="button"
+          class="px-3.5 py-2 rounded-full crimson-glass text-[#fff8f0] text-xs sm:text-sm font-semibold hover:bg-[#5c0f22] transition cursor-pointer"
+        >
+          Zoom 1x
+        </button>
+        <button
+          id="lightboxRotateBtn"
+          type="button"
+          class="px-3.5 py-2 rounded-full crimson-glass text-[#fff8f0] text-xs sm:text-sm font-semibold hover:bg-[#5c0f22] transition cursor-pointer"
+        >
+          لف ↻
+        </button>
+        <button
+          id="lightboxCloseBtn"
+          type="button"
+          aria-label="إغلاق"
+          class="w-10 h-10 rounded-full crimson-glass text-[#fff8f0] text-lg font-bold flex items-center justify-center hover:bg-[#5c0f22] transition cursor-pointer"
+        >
+          ✕
+        </button>
+      </div>
+    </div>
+
+    <!-- Image Stage -->
+    <div class="relative w-full max-w-4xl flex-1 flex items-center justify-center overflow-hidden">
+      <button
+        id="lightboxPrevBtn"
+        type="button"
+        aria-label="الصورة السابقة"
+        class="hidden sm:flex absolute right-2 z-20 w-11 h-11 rounded-full crimson-glass text-[#e6c27a] text-xl items-center justify-center hover:bg-[#5c0f22] transition cursor-pointer"
+      >
+        ›
+      </button>
+
+      <img id="lightboxImg" src="" alt="" class="lightbox-img" />
+
+      <div
+        id="lightboxFallback"
+        class="hidden text-center p-8 rounded-2xl crimson-glass max-w-sm space-y-2"
+      >
+        <span class="text-4xl animate-heart">❤️</span>
+        <p id="lightboxFallbackTitle" class="text-base font-bold text-[#e6c27a]"></p>
+        <p id="lightboxFallbackPath" class="text-xs text-[#fff8f0]/75" dir="ltr"></p>
+      </div>
+
+      <button
+        id="lightboxNextBtn"
+        type="button"
+        aria-label="الصورة التالية"
+        class="hidden sm:flex absolute left-2 z-20 w-11 h-11 rounded-full crimson-glass text-[#e6c27a] text-xl items-center justify-center hover:bg-[#5c0f22] transition cursor-pointer"
+      >
+        ‹
+      </button>
+    </div>
+
+    <!-- Caption + Mobile Prev/Next -->
+    <div class="w-full max-w-xl mt-4 space-y-3 text-center">
+      <p id="lightboxCaption" class="text-sm sm:text-base font-bold text-[#fff8f0]"></p>
+      <div class="flex sm:hidden items-center justify-center gap-4">
+        <button
+          id="lightboxPrevMobile"
+          type="button"
+          class="px-5 py-2 rounded-full crimson-glass text-[#e6c27a] text-sm font-bold active:scale-95 transition cursor-pointer"
+        >
+          السابقة
+        </button>
+        <button
+          id="lightboxNextMobile"
+          type="button"
+          class="px-5 py-2 rounded-full crimson-glass text-[#e6c27a] text-sm font-bold active:scale-95 transition cursor-pointer"
+        >
+          التالية
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* =====================================================================
+       CONFIGURATION (Root directory paths for GitHub Pages)
+    ===================================================================== */
+    const TARGET_DATE_ISO = "2027-01-01T00:00:00+02:00"; // Cairo/Egypt UTC+2
+    const SONG_SRC = "./song.mp3";
+
+    const photos = [
+      { src: "./photos1.jpg", caption: "أحلى بداية لينا سوا ❤️", baseRotate: 0 },
+      { src: "./photos2.jpg", caption: "ضحكتك دي بالدنيا كلها ✨", baseRotate: 0 },
+      { src: "./photos3.jpg", caption: "إطلالة الكورنيش اللي تخطف القلب 💕", baseRotate: 0 },
+      { src: "./photos4.jpg", caption: "الوردتين الأحمر وأجمل ليلة 🌹", baseRotate: 0 },
+      { src: "./photos5.jpg", caption: "سيلفي الجينز القمر 💫", baseRotate: -90 },
+      { src: "./photos6.jpg", caption: "مسكة إيدنا في العربية.. ويا رب دايماً سوا 🥂", baseRotate: 0 }
+    ];
+
+    /* =====================================================================
+       DOM REFERENCES
+    ===================================================================== */
+    const countdownScreen = document.getElementById("countdownScreen");
+    const surpriseContent = document.getElementById("surpriseContent");
+    const previewBtn = document.getElementById("previewBtn");
+    const backToCountdownBtn = document.getElementById("backToCountdownBtn");
+
+    const daysEl = document.getElementById("days");
+    const hoursEl = document.getElementById("hours");
+    const minutesEl = document.getElementById("minutes");
+    const secondsEl = document.getElementById("seconds");
+
+    const polaroidGrid = document.getElementById("polaroidGrid");
+
+    const lightboxModal = document.getElementById("lightboxModal");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxFallback = document.getElementById("lightboxFallback");
+    const lightboxFallbackTitle = document.getElementById("lightboxFallbackTitle");
+    const lightboxFallbackPath = document.getElementById("lightboxFallbackPath");
+    const lightboxCounter = document.getElementById("lightboxCounter");
+    const lightboxCaption = document.getElementById("lightboxCaption");
+    const lightboxZoomBtn = document.getElementById("lightboxZoomBtn");
+    const lightboxRotateBtn = document.getElementById("lightboxRotateBtn");
+    const lightboxCloseBtn = document.getElementById("lightboxCloseBtn");
+    const lightboxPrevBtn = document.getElementById("lightboxPrevBtn");
+    const lightboxNextBtn = document.getElementById("lightboxNextBtn");
+    const lightboxPrevMobile = document.getElementById("lightboxPrevMobile");
+    const lightboxNextMobile = document.getElementById("lightboxNextMobile");
+
+    const bgAudio = document.getElementById("bgAudio");
+    const playPauseBtn = document.getElementById("playPauseBtn");
+    const playIcon = document.getElementById("playIcon");
+    const pauseIcon = document.getElementById("pauseIcon");
+    const progressBar = document.getElementById("progressBar");
+    const currentTimeEl = document.getElementById("currentTime");
+    const durationTimeEl = document.getElementById("durationTime");
+    const audioError = document.getElementById("audioError");
+
+    /* =====================================================================
+       FLOATING HEARTS & GOLD SPARKLES BACKGROUND
+    ===================================================================== */
+    const heartsCanvas = document.getElementById("heartsCanvas");
+    const hCtx = heartsCanvas.getContext("2d");
+    let floatingItems = [];
+
+    function resizeHeartsCanvas() {
+      heartsCanvas.width = window.innerWidth;
+      heartsCanvas.height = window.innerHeight;
+    }
+
+    function initHearts() {
+      resizeHeartsCanvas();
+      floatingItems = [];
+      const count = Math.min(48, Math.floor(window.innerWidth / 24) + 20);
+      for (let i = 0; i < count; i++) {
+        const isHeart = Math.random() < 0.45;
+        floatingItems.push({
+          x: Math.random() * heartsCanvas.width,
+          y: Math.random() * heartsCanvas.height,
+          size: isHeart ? 7 + Math.random() * 10 : 1.5 + Math.random() * 2.5,
+          vy: 0.25 + Math.random() * 0.55,
+          vx: (Math.random() - 0.5) * 0.35,
+          alpha: isHeart ? 0.14 + Math.random() * 0.22 : 0.2 + Math.random() * 0.4,
+          isHeart,
+          color: isHeart
+            ? (Math.random() < 0.5 ? "#ff7a98" : "#d94162")
+            : "#e6c27a"
+        });
+      }
+    }
+
+    function drawHeart(ctx, x, y, size, color, alpha) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.scale(size / 16, size / 16);
+      ctx.globalAlpha = alpha;
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      ctx.moveTo(0, 5);
+      ctx.bezierCurveTo(-8, -3, -12, -11, 0, -5);
+      ctx.bezierCurveTo(12, -11, 8, -3, 0, 5);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function animateHearts() {
+      hCtx.clearRect(0, 0, heartsCanvas.width, heartsCanvas.height);
+      for (const item of floatingItems) {
+        item.y -= item.vy;
+        item.x += item.vx;
+
+        if (item.y < -24) {
+          item.y = heartsCanvas.height + 24;
+          item.x = Math.random() * heartsCanvas.width;
+        }
+        if (item.x < -24) item.x = heartsCanvas.width + 24;
+        if (item.x > heartsCanvas.width + 24) item.x = -24;
+
+        if (item.isHeart) {
+          drawHeart(hCtx, item.x, item.y, item.size, item.color, item.alpha);
+        } else {
+          hCtx.save();
+          hCtx.globalAlpha = item.alpha;
+          hCtx.fillStyle = item.color;
+          hCtx.beginPath();
+          hCtx.arc(item.x, item.y, item.size, 0, Math.PI * 2);
+          hCtx.fill();
+          hCtx.restore();
+        }
+      }
+      requestAnimationFrame(animateHearts);
+    }
+
+    /* =====================================================================
+       FESTIVE CONFETTI BURST
+    ===================================================================== */
+    const confettiCanvas = document.getElementById("confettiCanvas");
+    const cCtx = confettiCanvas.getContext("2d");
+    let confettiPieces = [];
+    let confettiActive = false;
+
+    function resizeConfettiCanvas() {
+      confettiCanvas.width = window.innerWidth;
+      confettiCanvas.height = window.innerHeight;
+    }
+
+    function launchConfetti() {
+      resizeConfettiCanvas();
+      confettiPieces = [];
+      const palette = ["#e6c27a", "#fff8f0", "#ff7a98", "#a81d3d", "#f5d796"];
+      for (let i = 0; i < 120; i++) {
+        confettiPieces.push({
+          x: Math.random() * confettiCanvas.width,
+          y: -Math.random() * confettiCanvas.height * 0.5,
+          w: 6 + Math.random() * 6,
+          h: 9 + Math.random() * 9,
+          vy: 2.6 + Math.random() * 3.8,
+          vx: (Math.random() - 0.5) * 2.5,
+          rot: Math.random() * Math.PI * 2,
+          vRot: (Math.random() - 0.5) * 0.16,
+          color: palette[Math.floor(Math.random() * palette.length)]
+        });
+      }
+      confettiActive = true;
+      renderConfetti();
+
+      setTimeout(() => {
+        confettiActive = false;
+        cCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+      }, 4200);
+    }
+
+    function renderConfetti() {
+      if (!confettiActive) return;
+      cCtx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+      for (const p of confettiPieces) {
+        p.y += p.vy;
+        p.x += p.vx;
+        p.rot += p.vRot;
+
+        cCtx.save();
+        cCtx.translate(p.x, p.y);
+        cCtx.rotate(p.rot);
+        cCtx.fillStyle = p.color;
+        cCtx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+        cCtx.restore();
+      }
+      requestAnimationFrame(renderConfetti);
+    }
+
+    /* =====================================================================
+       RENDER 6-PHOTO POLAROID GALLERY
+    ===================================================================== */
+    function renderPolaroids() {
+      polaroidGrid.innerHTML = "";
+      photos.forEach((photo, idx) => {
+        const card = document.createElement("article");
+        card.className = "polaroid cursor-pointer";
+        card.title = "اضغط للتكبير (Zoom)";
+
+        const frame = document.createElement("div");
+        frame.className = "polaroid-frame";
+
+        const img = document.createElement("img");
+        img.src = photo.src;
+        img.alt = photo.caption;
+        img.loading = "lazy";
+        if (photo.baseRotate) {
+          img.style.transform = `rotate(${photo.baseRotate}deg) scale(1.32)`;
+        }
+        img.onerror = () => {
+          frame.innerHTML = `
+            <div class="text-center p-4 space-y-2">
+              <span class="text-3xl animate-heart">❤️</span>
+              <p class="text-xs font-bold text-[#e6c27a]">صورة رقم ${idx + 1}</p>
+              <p class="text-[11px] text-[#fff8f0]/75" dir="ltr">${photo.src}</p>
+            </div>
+          `;
+        };
+
+        frame.appendChild(img);
+
+        const caption = document.createElement("p");
+        caption.className = "text-center text-sm sm:text-base font-bold text-[#4a0a18] mt-3 leading-snug";
+        caption.textContent = photo.caption;
+
+        card.appendChild(frame);
+        card.appendChild(caption);
+
+        card.addEventListener("click", () => openLightbox(idx));
+        polaroidGrid.appendChild(card);
+      });
+    }
+
+    /* =====================================================================
+       FULLSCREEN ZOOM / LIGHTBOX CONTROLS
+    ===================================================================== */
+    let activePhotoIndex = 0;
+    let zoomLevel = 1;
+    let extraRotation = 0;
+
+    function applyLightboxTransform() {
+      const photo = photos[activePhotoIndex] || { baseRotate: 0 };
+      const totalRotate = (photo.baseRotate || 0) + extraRotation;
+      lightboxImg.style.transform = `scale(${zoomLevel}) rotate(${totalRotate}deg)`;
+      lightboxZoomBtn.textContent = zoomLevel > 1 ? "Zoom 1.8x" : "Zoom 1x";
+    }
+
+    function updateLightboxPhoto() {
+      const photo = photos[activePhotoIndex];
+      zoomLevel = 1;
+      extraRotation = 0;
+
+      lightboxCounter.textContent = `${activePhotoIndex + 1} / ${photos.length}`;
+      lightboxCaption.textContent = photo.caption;
+
+      lightboxFallback.classList.add("hidden");
+      lightboxImg.classList.remove("hidden");
+      lightboxImg.alt = photo.caption;
+      lightboxImg.src = photo.src;
+
+      lightboxImg.onerror = () => {
+        lightboxImg.classList.add("hidden");
+        lightboxFallback.classList.remove("hidden");
+        lightboxFallbackTitle.textContent = `صورة رقم ${activePhotoIndex + 1}`;
+        lightboxFallbackPath.textContent = photo.src;
+      };
+
+      applyLightboxTransform();
+    }
+
+    function openLightbox(index) {
+      activePhotoIndex = (index + photos.length) % photos.length;
+      lightboxModal.classList.remove("hidden");
+      document.body.style.overflow = "hidden";
+      updateLightboxPhoto();
+    }
+
+    function closeLightbox() {
+      lightboxModal.classList.add("hidden");
+      document.body.style.overflow = "";
+      zoomLevel = 1;
+      extraRotation = 0;
+    }
+
+    function stepLightbox(delta) {
+      activePhotoIndex = (activePhotoIndex + delta + photos.length) % photos.length;
+      updateLightboxPhoto();
+    }
+
+    lightboxCloseBtn.addEventListener("click", closeLightbox);
+    lightboxPrevBtn.addEventListener("click", () => stepLightbox(-1));
+    lightboxNextBtn.addEventListener("click", () => stepLightbox(1));
+    lightboxPrevMobile.addEventListener("click", () => stepLightbox(-1));
+    lightboxNextMobile.addEventListener("click", () => stepLightbox(1));
+
+    lightboxZoomBtn.addEventListener("click", () => {
+      zoomLevel = zoomLevel > 1 ? 1 : 1.8;
+      applyLightboxTransform();
+    });
+
+    lightboxRotateBtn.addEventListener("click", () => {
+      extraRotation = (extraRotation + 90) % 360;
+      applyLightboxTransform();
+    });
+
+    lightboxModal.addEventListener("click", (e) => {
+      if (e.target === lightboxModal) closeLightbox();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (lightboxModal.classList.contains("hidden")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") stepLightbox(1);
+      if (e.key === "ArrowRight") stepLightbox(-1);
+    });
+
+    /* =====================================================================
+       AUDIO PLAYER (./song.mp3)
+    ===================================================================== */
+    function formatTime(sec) {
+      if (!Number.isFinite(sec) || sec < 0) return "0:00";
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return `${m}:${String(s).padStart(2, "0")}`;
+    }
+
+    function initAudio() {
+      bgAudio.src = SONG_SRC;
+
+      bgAudio.addEventListener("loadedmetadata", () => {
+        durationTimeEl.textContent = formatTime(bgAudio.duration);
+        audioError.classList.add("hidden");
+      });
+
+      bgAudio.addEventListener("timeupdate", () => {
+        currentTimeEl.textContent = formatTime(bgAudio.currentTime);
+        if (bgAudio.duration) {
+          progressBar.value = (bgAudio.currentTime / bgAudio.duration) * 100;
+        }
+      });
+
+      bgAudio.addEventListener("ended", () => {
+        playIcon.classList.remove("hidden");
+        pauseIcon.classList.add("hidden");
+      });
+
+      bgAudio.addEventListener("error", () => {
+        audioError.classList.remove("hidden");
+      });
+
+      playPauseBtn.addEventListener("click", async () => {
+        try {
+          if (bgAudio.paused) {
+            await bgAudio.play();
+            playIcon.classList.add("hidden");
+            pauseIcon.classList.remove("hidden");
+            audioError.classList.add("hidden");
+          } else {
+            bgAudio.pause();
+            playIcon.classList.remove("hidden");
+            pauseIcon.classList.add("hidden");
+          }
+        } catch (err) {
+          audioError.classList.remove("hidden");
+        }
+      });
+
+      progressBar.addEventListener("input", () => {
+        if (bgAudio.duration) {
+          bgAudio.currentTime = (progressBar.value / 100) * bgAudio.duration;
+        }
+      });
+    }
+
+    /* =====================================================================
+       COUNTDOWN & PREVIEW SWITCHING
+    ===================================================================== */
+    const targetTime = new Date(TARGET_DATE_ISO).getTime();
+    let countdownTimer = null;
+    let isUnlocked = false;
+
+    function pad(n) {
+      return String(Math.max(0, n)).padStart(2, "0");
+    }
+
+    function showSurprise(isPreview = false) {
+      isUnlocked = true;
+      countdownScreen.classList.add("hidden");
+      surpriseContent.classList.remove("hidden");
+      surpriseContent.classList.add("fade-in");
+      launchConfetti();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+
+      if (isPreview) {
+        backToCountdownBtn.classList.remove("hidden");
+      } else {
+        backToCountdownBtn.classList.add("hidden");
+      }
+    }
+
+    function showCountdown() {
+      isUnlocked = false;
+      surpriseContent.classList.add("hidden");
+      backToCountdownBtn.classList.add("hidden");
+      countdownScreen.classList.remove("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function updateCountdown() {
+      const diff = targetTime - Date.now();
+      if (diff <= 0) {
+        daysEl.textContent = "00";
+        hoursEl.textContent = "00";
+        minutesEl.textContent = "00";
+        secondsEl.textContent = "00";
+        if (countdownTimer) clearInterval(countdownTimer);
+        if (!isUnlocked) showSurprise(false);
+        return;
+      }
+
+      daysEl.textContent = pad(Math.floor(diff / (1000 * 60 * 60 * 24)));
+      hoursEl.textContent = pad(Math.floor((diff / (1000 * 60 * 60)) % 24));
+      minutesEl.textContent = pad(Math.floor((diff / (1000 * 60)) % 60));
+      secondsEl.textContent = pad(Math.floor((diff / 1000) % 60));
+    }
+
+    previewBtn.addEventListener("click", () => {
+      showSurprise(true);
+    });
+
+    backToCountdownBtn.addEventListener("click", () => {
+      showCountdown();
+    });
+
+    /* =====================================================================
+       INITIALIZE APP
+    ===================================================================== */
+    window.addEventListener("resize", () => {
+      resizeHeartsCanvas();
+      resizeConfettiCanvas();
+    });
+
+    window.onload = function () {
+      initHearts();
+      animateHearts();
+      renderPolaroids();
+      initAudio();
+      updateCountdown();
+      countdownTimer = setInterval(updateCountdown, 1000);
+    };
+  </script>
+</body>
+</html>
